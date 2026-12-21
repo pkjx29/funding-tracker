@@ -179,6 +179,12 @@ C03,Amount undisclosed,info,R261125-indewild,indē wild,2026-11-25,amount not di
 C03,Amount undisclosed,info,R261126-sukm,SUK-M,2026-11-26,amount not disclosed by any source
 C03,Amount undisclosed,info,R261204-mosaicwellness,Mosaic Wellness,2026-12-04,amount not disclosed by any source
 C03,Amount undisclosed,info,R261210-freshleaftea,Freshleaf Tea,2026-12-10,amount not disclosed by any source
+C03,Amount undisclosed,info,R261214-shortgungames,Shortgun Games,2026-12-14,amount not disclosed by any source
+C03,Amount undisclosed,info,R261216-chargze,Chargze,2026-12-16,amount not disclosed by any source
+C03,Amount undisclosed,info,R261217-finovamotors,Finova Motors,2026-12-17,amount not disclosed by any source
+C03,Amount undisclosed,info,R261217-incoresemicond,InCore Semiconductors,2026-12-17,amount not disclosed by any source
+C03,Amount undisclosed,info,R261219-sourceinc42mix,Source: Inc42  Mix of primary and secondary transaction,2026-12-19,amount not disclosed by any source
+C03,Amount undisclosed,info,R261221-mukeshbansal,Mukesh Bansal,2026-12-21,amount not disclosed by any source
 C04,Stage undisclosed,info,R250104-oyo,OYO,2025-01-04,no source names the stage
 C04,Stage undisclosed,info,R250107-bodmastechnolo,Bodmas Technologies,2025-01-07,no source names the stage
 C04,Stage undisclosed,info,R250107-pratilipi,Pratilipi,2025-01-07,no source names the stage
@@ -768,9 +774,21 @@ C04,Stage undisclosed,info,R261208-slice,Slice,2026-12-08,no source names the st
 C04,Stage undisclosed,info,R261210-frido,Frido,2026-12-10,no source names the stage
 C04,Stage undisclosed,info,R261211-mehman,Mehman,2026-12-11,no source names the stage
 C04,Stage undisclosed,info,R261211-qpiai,QpiAI,2026-12-11,no source names the stage
+C04,Stage undisclosed,info,R261214-astrmintellige,ASTRM Intelligence Labs,2026-12-14,no source names the stage
 C04,Stage undisclosed,info,R261214-constl,Constl,2026-12-14,no source names the stage
-C04,Stage undisclosed,info,R261214-nabhdrishtiaer,Nabhdrishti Aerospace,2026-12-14,no source names the stage
+C04,Stage undisclosed,info,R261214-shortgungames,Shortgun Games,2026-12-14,no source names the stage
 C04,Stage undisclosed,info,R261214-skillmatics,Skillmatics,2026-12-14,no source names the stage
+C04,Stage undisclosed,info,R261214-vaaniairesearc,Vaani AI Research,2026-12-14,no source names the stage
+C04,Stage undisclosed,info,R261215-humanizetechai,humanizetech.ai,2026-12-15,no source names the stage
+C04,Stage undisclosed,info,R261215-probus,Probus,2026-12-15,no source names the stage
+C04,Stage undisclosed,info,R261215-solara,SOLARA,2026-12-15,no source names the stage
+C04,Stage undisclosed,info,R261216-genworkshealth,GenWorks Health,2026-12-16,no source names the stage
+C04,Stage undisclosed,info,R261216-vyomic,VyomIC,2026-12-16,no source names the stage
+C04,Stage undisclosed,info,R261217-hylanpowerone,Hylan Power One,2026-12-17,no source names the stage
+C04,Stage undisclosed,info,R261219-sourceinc42mix,Source: Inc42  Mix of primary and secondary transaction,2026-12-19,no source names the stage
+C04,Stage undisclosed,info,R261221-lymphlabs,Lymph Labs,2026-12-21,no source names the stage
+C04,Stage undisclosed,info,R261221-mukeshbansal,Mukesh Bansal,2026-12-21,no source names the stage
+C04,Stage undisclosed,info,R261221-nootie,Nootie,2026-12-21,no source names the stage
 C05,No investor named,info,R250113-weworkindia,WeWork India,2025-01-13,no investor named
 C05,No investor named,info,R250115-eulermotors,Euler Motors,2025-01-15,no investor named
 C05,No investor named,info,R250116-houseofchikank,House of Chikankari,2025-01-16,no investor named
@@ -905,6 +923,10 @@ C05,No investor named,info,R261208-ecozen,Ecozen Solutions,2026-12-08,no investo
 C05,No investor named,info,R261208-pepagora,Pepagora,2026-12-08,no investor named
 C05,No investor named,info,R261211-mehman,Mehman,2026-12-11,no investor named
 C05,No investor named,info,R261211-raphemphibr,Raphe mPhibr,2026-12-11,no investor named
+C05,No investor named,info,R261216-chargze,Chargze,2026-12-16,no investor named
+C05,No investor named,info,R261219-sourceinc42mix,Source: Inc42  Mix of primary and secondary transaction,2026-12-19,no investor named
+C05,No investor named,info,R261221-lymphlabs,Lymph Labs,2026-12-21,no investor named
+C05,No investor named,info,R261221-mukeshbansal,Mukesh Bansal,2026-12-21,no investor named
 C06,Sector unclassified,warning,R250107-vehanttechnolo,Vehant Technologies,2025-01-07,no sector label and no keyword match
 C06,Sector unclassified,warning,R250116-motorfloor,Motorfloor,2025-01-16,no sector label and no keyword match
 C06,Sector unclassified,warning,R250118-gridos,Grid OS,2025-01-18,no sector label and no keyword match
@@ -1046,6 +1068,9 @@ C06,Sector unclassified,warning,R261121-sourceinc42par,Source: Inc42 Part of a l
 C06,Sector unclassified,warning,R261123-ionicwealth,Ionic Wealth,2026-11-23,no sector label and no keyword match
 C06,Sector unclassified,warning,R261211-tbxformerlytra,TBX (formerly TransBnk),2026-12-11,no sector label and no keyword match
 C06,Sector unclassified,warning,R261214-constl,Constl,2026-12-14,no sector label and no keyword match
+C06,Sector unclassified,warning,R261219-sourceinc42mix,Source: Inc42  Mix of primary and secondary transaction,2026-12-19,no sector label and no keyword match
+C06,Sector unclassified,warning,R261221-lymphlabs,Lymph Labs,2026-12-21,no sector label and no keyword match
+C06,Sector unclassified,warning,R261221-mukeshbansal,Mukesh Bansal,2026-12-21,no sector label and no keyword match
 C07,City unknown,info,R250102-ayefinance,Aye Finance,2025-01-02,no report states where the company is based
 C07,City unknown,info,R250102-klassroom,Klassroom,2025-01-02,no report states where the company is based
 C07,City unknown,info,R250106-blackcarrot,BlackCarrot,2025-01-06,no report states where the company is based
@@ -1378,7 +1403,6 @@ C07,City unknown,info,R250801-bhindiio,Bhindi.io,2025-08-01,no report states whe
 C07,City unknown,info,R250805-fibelendingarm,Fibe,2025-08-05,no report states where the company is based
 C07,City unknown,info,R250805-jehaerospace,Jeh Aerospace,2025-08-05,no report states where the company is based
 C07,City unknown,info,R250805-politepowertec,Polite Powertech,2025-08-05,no report states where the company is based
-C07,City unknown,info,R250805-prozo,Prozo,2025-08-05,no report states where the company is based
 C07,City unknown,info,R250805-rifaai,Rifa AI,2025-08-05,no report states where the company is based
 C07,City unknown,info,R250805-shortgun,Shortgun Games,2025-08-05,no report states where the company is based
 C07,City unknown,info,R250805-tryo,Tryo,2025-08-05,no report states where the company is based
@@ -2080,6 +2104,18 @@ C07,City unknown,info,R261210-grokalph2cnt,GroKalp H2CNT,2026-12-10,no report st
 C07,City unknown,info,R261211-mehman,Mehman,2026-12-11,no report states where the company is based
 C07,City unknown,info,R261211-tbx,TBX,2026-12-11,no report states where the company is based
 C07,City unknown,info,R261214-constl,Constl,2026-12-14,no report states where the company is based
+C07,City unknown,info,R261214-shortgungames,Shortgun Games,2026-12-14,no report states where the company is based
+C07,City unknown,info,R261214-vaaniairesearc,Vaani AI Research,2026-12-14,no report states where the company is based
+C07,City unknown,info,R261215-kara,Kara,2026-12-15,no report states where the company is based
+C07,City unknown,info,R261215-probus,Probus,2026-12-15,no report states where the company is based
+C07,City unknown,info,R261216-chargze,Chargze,2026-12-16,no report states where the company is based
+C07,City unknown,info,R261216-spacerelays,SpaceRelays,2026-12-16,no report states where the company is based
+C07,City unknown,info,R261217-dripclub,Drip Club,2026-12-17,no report states where the company is based
+C07,City unknown,info,R261217-finovamotors,Finova Motors,2026-12-17,no report states where the company is based
+C07,City unknown,info,R261219-sourceinc42mix,Source: Inc42  Mix of primary and secondary transaction,2026-12-19,no report states where the company is based
+C07,City unknown,info,R261221-lymphlabs,Lymph Labs,2026-12-21,no report states where the company is based
+C07,City unknown,info,R261221-mukeshbansal,Mukesh Bansal,2026-12-21,no report states where the company is based
+C07,City unknown,info,R261221-nootie,Nootie,2026-12-21,no report states where the company is based
 C09,Possible duplicate round,warning,R250127-emiza,Emiza,2025-01-27,"11 days after R250116-emiza ($5.775 Mn then, $11.586 Mn now)"
 C09,Possible duplicate round,warning,R250131-captainfresh,Captain Fresh,2025-01-31,"14 days after R250117-captainfresh ($2.3 Mn then, $28.872 Mn now)"
 C09,Possible duplicate round,warning,R250207-bobabhai,Boba Bhai,2025-02-07,"25 days after R250113-bobabhai ($3.46 Mn then, $0.103 Mn now)"
@@ -2112,33 +2148,30 @@ C09,Possible duplicate round,warning,R261008-zinara,Zinara,2026-10-08,"20 days a
 C09,Possible duplicate round,warning,R261112-desibleai,Desible.ai,2026-11-12,"36 days after R261007-desibleai ($3.308 Mn then, $3.403 Mn now)"
 C09,Possible duplicate round,warning,R261126-giva,GIVA,2026-11-26,"23 days after R261103-giva ($100 Mn then, $9.735 Mn now)"
 C09,Possible duplicate round,warning,R261201-soketai,Soket AI,2026-12-01,"13 days after R261118-soketai ($4 Mn then, $27 Mn now)"
-C11,Amount outlier for its stage,warning,R250121-joyspoon,JoySpoon,2025-01-21,$0.065 Mn is outside the usual Seed range ($0.10-25.9 Mn)
-C11,Amount outlier for its stage,warning,R250205-fitspire,Fitspire,2025-02-05,$1 Mn is outside the usual Series A range ($1.14-54.1 Mn)
+C11,Amount outlier for its stage,warning,R250121-joyspoon,JoySpoon,2025-01-21,$0.065 Mn is outside the usual Seed range ($0.10-27.7 Mn)
+C11,Amount outlier for its stage,warning,R250205-fitspire,Fitspire,2025-02-05,$1 Mn is outside the usual Series A range ($1.13-53.3 Mn)
 C11,Amount outlier for its stage,warning,R250311-zolve,Zolve,2025-03-11,$251 Mn is outside the usual Series B range ($1.92-155.9 Mn)
-C11,Amount outlier for its stage,warning,R250508-pbhealthcare,PB Healthcare,2025-05-08,$218 Mn is outside the usual Seed range ($0.10-25.9 Mn)
-C11,Amount outlier for its stage,warning,R250528-saarathifinanc,Saarathi Finance,2025-05-28,$55.627 Mn is outside the usual Series A range ($1.14-54.1 Mn)
-C11,Amount outlier for its stage,warning,R250611-piston,Piston,2025-06-11,$7.5 Mn is outside the usual Pre-Seed range ($0.04-6.8 Mn)
-C11,Amount outlier for its stage,warning,R250903-pbhealthcare,PB Healthcare,2025-09-03,$218 Mn is outside the usual Seed range ($0.10-25.9 Mn)
+C11,Amount outlier for its stage,warning,R250508-pbhealthcare,PB Healthcare,2025-05-08,$218 Mn is outside the usual Seed range ($0.10-27.7 Mn)
+C11,Amount outlier for its stage,warning,R250528-saarathifinanc,Saarathi Finance,2025-05-28,$55.627 Mn is outside the usual Series A range ($1.13-53.3 Mn)
+C11,Amount outlier for its stage,warning,R250611-piston,Piston,2025-06-11,$7.5 Mn is outside the usual Pre-Seed range ($0.04-6.6 Mn)
+C11,Amount outlier for its stage,warning,R250903-pbhealthcare,PB Healthcare,2025-09-03,$218 Mn is outside the usual Seed range ($0.10-27.7 Mn)
 C11,Amount outlier for its stage,warning,R250916-pharmeasy,PharmEasy,2025-09-16,$193.072 Mn is outside the usual Debt range ($0.67-153.2 Mn)
-C11,Amount outlier for its stage,warning,R251006-decortwist,DecorTwist,2025-10-06,$0.2 Mn is outside the usual Pre-Series A range ($0.20-18.9 Mn)
-C11,Amount outlier for its stage,warning,R251104-blyp,Blyp,2025-11-04,$0.056 Mn is outside the usual Pre-Series A range ($0.20-18.9 Mn)
-C11,Amount outlier for its stage,warning,R251106-giga,Giga,2025-11-06,$61 Mn is outside the usual Series A range ($1.14-54.1 Mn)
-C11,Amount outlier for its stage,warning,R251113-parallelwebsys,Parallel Web Systems,2025-11-13,$100 Mn is outside the usual Series A range ($1.14-54.1 Mn)
-C11,Amount outlier for its stage,warning,R260105-mylapay,Mylapay,2026-01-05,$1 Mn is outside the usual Series A range ($1.14-54.1 Mn)
+C11,Amount outlier for its stage,warning,R251104-blyp,Blyp,2025-11-04,$0.056 Mn is outside the usual Pre-Series A range ($0.20-19.6 Mn)
+C11,Amount outlier for its stage,warning,R251106-giga,Giga,2025-11-06,$61 Mn is outside the usual Series A range ($1.13-53.3 Mn)
+C11,Amount outlier for its stage,warning,R251113-parallelwebsys,Parallel Web Systems,2025-11-13,$100 Mn is outside the usual Series A range ($1.13-53.3 Mn)
+C11,Amount outlier for its stage,warning,R260105-mylapay,Mylapay,2026-01-05,$1 Mn is outside the usual Series A range ($1.13-53.3 Mn)
 C11,Amount outlier for its stage,warning,R260202-dreamflyinnova,Dreamfly Innovations,2026-02-02,$0.328 Mn is outside the usual Debt range ($0.67-153.2 Mn)
-C11,Amount outlier for its stage,warning,R260210-slurrpfarm,Slurrp Farm,2026-02-10,$3.313 Mn is outside the usual Series C range ($6.21-211.8 Mn)
-C11,Amount outlier for its stage,warning,R260227-temple,Temple,2026-02-27,$54 Mn is outside the usual Seed range ($0.10-25.9 Mn)
-C11,Amount outlier for its stage,warning,R260609-bazaarnow,BazaarNow,2026-06-09,$7.551 Mn is outside the usual Pre-Seed range ($0.04-6.8 Mn)
+C11,Amount outlier for its stage,warning,R260210-slurrpfarm,Slurrp Farm,2026-02-10,$3.313 Mn is outside the usual Series C range ($6.63-193.9 Mn)
+C11,Amount outlier for its stage,warning,R260227-temple,Temple,2026-02-27,$54 Mn is outside the usual Seed range ($0.10-27.7 Mn)
+C11,Amount outlier for its stage,warning,R260609-bazaarnow,BazaarNow,2026-06-09,$7.551 Mn is outside the usual Pre-Seed range ($0.04-6.6 Mn)
 C11,Amount outlier for its stage,warning,R260615-sarvam,Sarvam,2026-06-15,$234 Mn is outside the usual Series B range ($1.92-155.9 Mn)
-C11,Amount outlier for its stage,warning,R260617-pramaanalabs,Pramaana Labs,2026-06-17,$27 Mn is outside the usual Seed range ($0.10-25.9 Mn)
-C11,Amount outlier for its stage,warning,R260624-vishalsikka,Vishal Sikka,2026-06-24,$32 Mn is outside the usual Seed range ($0.10-25.9 Mn)
-C11,Amount outlier for its stage,warning,R260625-hangtensystems,Hang Ten Systems,2026-06-24,$32 Mn is outside the usual Seed range ($0.10-25.9 Mn)
+C11,Amount outlier for its stage,warning,R260624-vishalsikka,Vishal Sikka,2026-06-24,$32 Mn is outside the usual Seed range ($0.10-27.7 Mn)
+C11,Amount outlier for its stage,warning,R260625-hangtensystems,Hang Ten Systems,2026-06-24,$32 Mn is outside the usual Seed range ($0.10-27.7 Mn)
 C11,Amount outlier for its stage,warning,R260707-stylework,Stylework,2026-07-07,$1 Mn is outside the usual Pre-Series B range ($1.32-41.5 Mn)
 C11,Amount outlier for its stage,warning,R260818-wisprflow,Wispr Flow,2026-08-17,$280 Mn is outside the usual Series B range ($1.92-155.9 Mn)
-C11,Amount outlier for its stage,warning,R260827-oorjaa,OORJAA,2026-08-27,$1.015 Mn is outside the usual Series A range ($1.14-54.1 Mn)
-C11,Amount outlier for its stage,warning,R261022-different,Different,2026-10-22,$48 Mn is outside the usual Seed range ($0.10-25.9 Mn)
-C11,Amount outlier for its stage,warning,R261130-astrobase,Astrobase,2026-11-30,$75 Mn is outside the usual Series A range ($1.14-54.1 Mn)
-C11,Amount outlier for its stage,warning,R261201-soketai,Soket AI,2026-12-01,$27 Mn is outside the usual Seed range ($0.10-25.9 Mn)
+C11,Amount outlier for its stage,warning,R260827-oorjaa,OORJAA,2026-08-27,$1.015 Mn is outside the usual Series A range ($1.13-53.3 Mn)
+C11,Amount outlier for its stage,warning,R261022-different,Different,2026-10-22,$48 Mn is outside the usual Seed range ($0.10-27.7 Mn)
+C11,Amount outlier for its stage,warning,R261130-astrobase,Astrobase,2026-11-30,$75 Mn is outside the usual Series A range ($1.13-53.3 Mn)
 C13,INR/USD mismatch,warning,R251029-jupiter,Jupiter,2025-10-29,"ENT-10606028: Rs 115 Cr and $15 Mn imply 76.7 INR/USD, reference rate was 88.7"
 C13,INR/USD mismatch,warning,R251029-jupiter,Jupiter,2025-10-29,"ET-124908900: Rs 115 Cr and $15 Mn imply 76.7 INR/USD, reference rate was 88.2"
 C13,INR/USD mismatch,warning,R260121-cuminco,Cumin Co.,2026-01-21,"ENT-11017896: Rs 41 Cr and $5 Mn imply 82.0 INR/USD, reference rate was 91.6"
