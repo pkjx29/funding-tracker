@@ -8,22 +8,22 @@ same way. So every round keeps each figure that was reported for it, a written r
 is shown, and 18 automated checks decide which rounds a person should look at.
 
 <!-- stats:start -->
-_Numbers below are rewritten by every run. Last run: 21 December 2026._
+_Numbers below are rewritten by every run. Last run: 28 December 2026._
 
 | | |
 | --- | ---: |
-| Funding rounds tracked | **2,423** |
-| Period covered | 02 Jan 2025 to 21 Dec 2026 |
-| Source reports matched to a round | 4,950 |
-| Duplicate reports merged | 2,527 |
-| ...of which the company name differed between reports | 248 |
-| Rounds confirmed by two or more sources | 1,681 (69%) |
-| Disclosed funding | USD 31.76 bn across 2,237 rounds |
-| Median disclosed round | USD 3.70 mn |
+| Funding rounds tracked | **2,443** |
+| Period covered | 02 Jan 2025 to 28 Dec 2026 |
+| Source reports matched to a round | 4,990 |
+| Duplicate reports merged | 2,547 |
+| ...of which the company name differed between reports | 250 |
+| Rounds confirmed by two or more sources | 1,692 (69%) |
+| Disclosed funding | USD 31.98 bn across 2,255 rounds |
+| Median disclosed round | USD 3.68 mn |
 | Automated checks | 18 |
-| Rounds where sources disagree on the amount by more than 10% | 71 |
+| Rounds where sources disagree on the amount by more than 10% | 72 |
 | Rounds with a lakh/crore or million/billion mismatch | 1 |
-| Funding headlines not yet matched to a round (review list) | 353 |
+| Funding headlines not yet matched to a round (review list) | 352 |
 <!-- stats:end -->
 
 ![The Excel dashboard](docs/dashboard.png)
